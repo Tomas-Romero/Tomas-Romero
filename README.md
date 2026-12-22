@@ -19,7 +19,7 @@
 
 ### 🚀 About me
 
-Advanced 4th-year Information Systems Engineering student at **UTN** (Universidad Tecnológica Nacional), based in San Rafael, Mendoza, Argentina. Since 2023 I've worked as a freelance full stack developer with systems of my own and for real clients already in production, covering the whole cycle: requirements gathering, architecture, UX/UI, backend, data modeling, testing and continuous deployment.
+Last-year Information Systems Engineering student at **UTN** (Universidad Tecnológica Nacional), based in San Rafael, Mendoza, Argentina. Since 2023 I've worked as a freelance full stack developer with systems of my own and for real clients already in production, covering the whole cycle: requirements gathering, architecture, UX/UI, backend, data modeling, testing and continuous deployment.
 
 I care about shipping something that actually works for real users, and I use personal projects to keep sharpening my stack. I'm currently looking for an **internship or a first formal IT role** where I can bring end-to-end delivery experience and keep growing inside a team with real engineering standards.
 
